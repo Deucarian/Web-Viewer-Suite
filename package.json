@@ -1,8 +1,8 @@
 {
   "name": "com.deucarian.web-viewer-suite",
   "version": "0.2.0",
-  "displayName": "Deucarian Web Viewer Suite",
-  "description": "Implementation-free bundle of the reusable Deucarian WebGL viewer stack and a reference composition sample.",
+  "displayName": "KernKit Web Viewer Suite",
+  "description": "Implementation-free bundle of the reusable KernKits WebGL viewer stack and a reference composition sample.",
   "unity": "6000.0",
   "license": "MIT",
   "author": {
@@ -13,7 +13,7 @@
     "url": "git+https://github.com/Deucarian/Web-Viewer-Suite.git"
   },
   "keywords": [
-    "deucarian",
+    "kernkit", "kernkits",
     "viewer",
     "webgl",
     "suite",
