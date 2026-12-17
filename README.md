@@ -1,7 +1,7 @@
-# Deucarian Web Viewer Suite
+# KernKit Web Viewer Suite
 
 `com.deucarian.web-viewer-suite` installs the proven reusable stack used by
-Deucarian browser-hosted 3D viewers. It is deliberately implementation-free:
+browser-hosted 3D viewers built with KernKits. It is deliberately implementation-free:
 there is no Runtime or Editor assembly and no second viewer framework.
 
 The suite members are the direct package dependencies and are intentionally

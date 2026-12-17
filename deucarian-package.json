@@ -1,6 +1,6 @@
 {
   "packageId": "com.deucarian.web-viewer-suite",
-  "displayName": "Deucarian Web Viewer Suite",
+  "displayName": "KernKit Web Viewer Suite",
   "samplePolicy": "compiled-example",
   "ownedCapabilities": [],
   "runtimeAssemblies": [],
